@@ -1,0 +1,80 @@
+.subheader {
+  background: #232f3e;
+  color: white;
+  padding: 8px 20px;
+}
+
+.subheader-inner {
+  display: flex;
+  gap: 24px;
+}
+
+.menu-item {
+  position: relative;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.menu-item:hover .mega-dropdown {
+  display: grid;
+}
+
+/* MEGA MENU */
+.mega-dropdown {
+  display: none;
+  position: absolute;
+  top: 32px;
+  left: 0;
+  width: 1000px;
+  background: #fff;
+  color: #000;
+  padding: 24px;
+  z-index: 1000;
+
+  grid-template-columns: repeat(3, 1fr) 1.5fr;
+  gap: 24px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* TEXT COLUMNS */
+.menu-column h4 {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.menu-column p {
+  margin: 6px 0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.menu-column p:hover {
+  text-decoration: underline;
+}
+
+/* IMAGE COLUMN — HORIZONTAL */
+.image-column {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+/* IMAGE CARD */
+.image-card {
+  width: 33%;
+  text-align: center;
+}
+
+.image-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.image-card p {
+  margin-top: 6px;
+  font-size: 13px;
+}

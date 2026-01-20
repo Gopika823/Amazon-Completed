@@ -1,0 +1,72 @@
+/* PAGE WRAPPER */
+.appliances-wrapper {
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* SIDEBAR */
+.appliances-sidebar {
+  width: 240px;
+  padding-right: 20px;
+  border-right: 1px solid #ddd;
+  flex-shrink: 0;
+}
+
+.appliances-sidebar h4 {
+  margin: 18px 0 8px;
+  font-size: 14px;
+}
+
+.appliances-sidebar label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+/* CONTENT */
+.appliances-content {
+  flex: 1;
+  padding-left: 20px;
+  overflow-x: hidden; /* 🚫 NO horizontal scroll */
+}
+
+/* TITLE */
+.appliances-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* PRODUCT GRID (4 PER ROW) */
+.appliances-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* PRODUCT CARD SAFETY */
+.product-card {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* PAGINATION */
+.appliances-pagination {
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.appliances-pagination button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.appliances-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

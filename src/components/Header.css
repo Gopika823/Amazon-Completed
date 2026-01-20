@@ -1,0 +1,230 @@
+/* ===== MAIN HEADER ===== */
+.header {
+  background-color: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  justify-content: space-between;
+}
+
+/* LEFT */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  font-size: 14px;
+}
+
+.location {
+  display: flex;
+  flex-direction: column;
+}
+
+.small-text {
+  font-size: 11px;
+  color: #ccc;
+}
+
+.bold-text {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* SEARCH */
+.header-search {
+  display: flex;
+  flex: 1;
+  margin: 0 20px;
+   max-width: 650px;
+  height: 38px;
+}
+
+.header-search select {
+  padding: 8px;
+  border: none;
+}
+
+.header-search input {
+  flex: 1;
+  padding: 6px;
+  border: none;
+}
+
+.search-btn {
+  background-color: #febd69;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cart {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout-btn {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+/* ===== CATEGORY BAR ===== */
+.sub-header {
+  background-color: #232f3e;
+  display: flex;
+  gap: 15px;
+  padding: 8px 20px;
+  font-size: 14px;
+  color: white;
+  align-items: center;
+}
+
+.sub-header span {
+  cursor: pointer;
+}
+
+.sub-header span:hover {
+  text-decoration: underline;
+}
+
+.sub-link {
+  color: white;
+  text-decoration: none;
+}
+
+.sub-link:hover {
+  text-decoration: underline;
+}
+
+.all-btn {
+  font-weight: bold;
+}
+
+
+
+/* ACCOUNT DROPDOWN */
+.account-wrapper {
+  position: relative;
+}
+
+.account-dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 420px;
+  background: white;
+  color: black;
+  display: none;
+  padding: 15px;
+  border: 1px solid #ddd;
+  z-index: 1000;
+}
+
+.account-wrapper:hover .account-dropdown {
+  display: flex;
+}
+
+.dropdown-left,
+.dropdown-right {
+  width: 50%;
+  padding: 10px;
+}
+
+.dropdown-left h4,
+.dropdown-right h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.dropdown-left p,
+.dropdown-right p,
+.dropdown-right a {
+  font-size: 13px;
+  margin: 6px 0;
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown-left p:hover,
+.dropdown-right p:hover,
+.dropdown-right a:hover {
+  text-decoration: underline;
+}
+
+.logout-link {
+  background: none;
+  border: solid;
+  color: white;
+  cursor: pointer;
+  padding: 0px;
+  margin-top: 10px;
+  
+}
+
+
+.cart {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cart-icon {
+  font-size: 22px;
+}
+
+/* 🔴 RED CIRCLE */
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -4px;
+  background-color: #e53935; /* red */
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.cart-text {
+  font-size: 13px;
+  margin-top: 2px;
+}
